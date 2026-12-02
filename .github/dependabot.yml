@@ -8,3 +8,11 @@ updates:
       prefix: "chore(nix)"
     assignees:
       - "devinrsmith"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore(ci)"
+    assignees:
+      - "devinrsmith"
