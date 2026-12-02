@@ -24,11 +24,11 @@ jobs:
         # Linux and macOS: the module has Darwin-specific paths (sysctl, JDK layout).
         os: [ubuntu-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@3dc140bfc76c49fbd4dd958429132e3746bcb086 # v31.11.5
 
       - name: Syntax check
         run: nix-instantiate --parse gradle-wrapper.nix > /dev/null
